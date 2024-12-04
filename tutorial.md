@@ -4,7 +4,7 @@ This part of the Wiki provides an overview of the architecture of OpenIot and in
 
 ### Architecture
 
-Before you start you may want to have a look into the [[architecture of OpenIot|architecture]]
+Before we start with the code samples you may want to have a look into the [[OpenIot's architecture|architecture]]
 
 
 ## Code Samples 
