@@ -24,3 +24,4 @@ Currently, Connectors exist for MQTT, REST, digital input/output, and a web user
 
 The application contains the user’s logic. It defines Elements and Events, which communicate with each other to implement the desired functionality.
 
+[[<< Back to Getting Started|tutorial]]
