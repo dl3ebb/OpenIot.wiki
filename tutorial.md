@@ -24,6 +24,7 @@ In this setup:
 This simple configuration will help us demonstrate the main features of OpenIot.
 
 Once you have completed the setup, you can proceed to the first example, which is available in the examples directory.
+
 ## 01 HelloOpenIot
 
     /**
@@ -94,6 +95,9 @@ This code registers an EventListener with the Event Manager. It is triggered whe
 
 An important detail is the value `NewBoolValue` used during registration. This value is a unique integer constant representing the `NewBoolValueEvent`. Using an integer constant for event identification significantly improves performance during event processing, as it is much faster to compare integers than to compare class names.
 
+When you upload this code to your device and press the button, the LED will toggle on or off.
 
+## 02 Logging 
 
+.TBC.
 
