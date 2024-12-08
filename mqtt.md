@@ -99,3 +99,5 @@ For the LED, the value of `/Labs/HelloMqtt/app/Led1/status` will also change, as
 Additionally, the LED has a subscribe topic that binds it to the value of the topic `/Labs/HelloMqtt/app/Led1/command`. If you publish `true` to the topic `/Labs/HelloMqtt/app/Led1/command` in MQTT Explorer, the LED will turn on.
 
 The MQTT connector accepts `true`, `on`, or `1` for logical `true`, and any other values will be evaluated as logical `false`.
+
+[[Back to wifi|wifi]] <p align="right">[[Forward to REST|rest]]</p>
