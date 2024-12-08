@@ -1,6 +1,8 @@
+All IoT devices communicate with each other via an MQTT broker. In my example, it's a local [[Eclipse Mosquitto server|https://mosquitto.org/]]. The installation is very simple and is described on the [[Server Setup|serversetup]] page.
 
+To monitor the MQTT server, I use the tool [[MQTT Explorer|https://mqtt-explorer.com/]].
 
-
+The following example demonstrates the use of the MQTT connector. Please adjust the configuration data to match your environment.
 
     /**
      * Demo of the MQTT Usage
@@ -57,3 +59,43 @@
         openIot.loop();
     }
 
+In addition to configuring the WLAN, the MQTT server is now also configured. This is done with the following lines:
+
+    mqttConnector->setEnable(true);
+    mqttConnector->setServer (MQTT_SERVER);
+    mqttConnector->setPrefix (MQTT_PREFIX);
+
+`MQTT_SERVER` is the IP address or hostname of the IoT server. `MQTT_PREFIX` is the prefix for the device.
+
+Next, we need to register the elements of the application with the MQTT connector to ensure they are transmitted to the MQTT broker.
+
+There is a distinction between registering for publish and subscribe. The switch is registered as a publish:
+
+    mqttConnector->registerPublish(switch1, "/app/Switch1/status");
+
+The LED is registered as both publish and subscribe:
+
+    mqttConnector->registerSubscribe(led1, "/app/Led1/command");
+    mqttConnector->registerPublish(led1, "/app/Led1/status");
+
+When the device restarts, you can observe the MQTT status in the console, and the device will connect to the server:
+
+
+    INFO  - ---- Mqtt settings : ------
+    INFO  - Enabled               : true
+    INFO  - Server                : your.mqtt.server
+    INFO  - Port                  : 1883
+    INFO  - Prefix                : /Labs/HelloMqtt
+    INFO  - ClientId              :
+    INFO  - Username              :
+    INFO  - Password              :
+    INFO  - Connect to MQTT Server
+    INFO  - Mqtt Connection established.
+ 
+When the switch is pressed, you can observe in the MQTT Explorer that the value for the topic `/Labs/HelloMqtt/app/Switch1/status` changes from `false` to `true.`
+
+For the LED, the value of `/Labs/HelloMqtt/app/Led1/status` will also change, as it is turned on when the switch is pressed.
+
+Additionally, the LED has a subscribe topic that binds it to the value of the topic `/Labs/HelloMqtt/app/Led1/command`. If you publish `true` to the topic `/Labs/HelloMqtt/app/Led1/command` in MQTT Explorer, the LED will turn on.
+
+The MQTT connector accepts `true`, `on`, or `1` for logical `true`, and any other values will be evaluated as logical `false`.
