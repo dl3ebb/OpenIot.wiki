@@ -7,7 +7,7 @@ To address this critical dependency, it's essential to plan for the server's hig
 
 **1. High Availability (HA):**
 
-* Deploy the management server as an HA application using a Proxmox cluster.
+* Deploy the management server as an HA application e.g. by using a Proxmox cluster.
 * The cluster should consist of at least three redundant nodes.
 
 **2. Geographic Distribution:**
