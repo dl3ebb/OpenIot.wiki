@@ -1,4 +1,6 @@
-All IoT devices communicate with each other via an MQTT broker. In my example, it's a local [[Eclipse Mosquitto server|https://mosquitto.org/]]. The installation is very simple and is described on the [[Server Setup|serversetup]] page.
+# MQTT
+
+All my IoT devices communicate with each other via an MQTT broker. In my example, it's a local [[Eclipse Mosquitto server|https://mosquitto.org/]]. The installation is very simple and is described on the [[Server Setup|serversetup]] page.
 
 To monitor the MQTT server, I use the tool [[MQTT Explorer|https://mqtt-explorer.com/]].
 
