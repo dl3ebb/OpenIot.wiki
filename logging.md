@@ -47,3 +47,18 @@ The following example demonstrates how to configure and use the logging interfac
     }
 
 
+This example demonstrates how to use the serial logger. It is initialized by specifying the baud rate and assigning the logger to the OpenIot core.
+
+    serialLogger->setBaudrate(115200);
+    openIot.setLogger(serialLogger);
+        
+Logging to the system is performed by calling one of the methods `error`, `warn`, `info`, or `debug` on the global logger object.
+
+    logger->info (F("LED new Value : %s"), event->newValue ? "true" : "false");
+
+The logger object internally uses the `vsnprintf` method. The string can include any standard printf placeholders and accept any number of arguments. The methods only accept the `__FlashStringHelper` object for the format string, as the strings should be stored in flash memory anyway.
+
+The syslog feature is explained in a separate example: [[09 SyslogLogger|sysloglogger]].
+
+
+
