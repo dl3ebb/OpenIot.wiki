@@ -19,3 +19,8 @@ For an overview of the features the OpenIot core offers, [[read this page|featur
 # Getting started
 
 Ready to get your fingers dirty ? We have some code examples and how to set up the whole OpenIot environment. [[Get started here|tutorial]]
+
+In addition to the code examples, most larger applications require a central server that hosts services such as MQTT, logging, web updates, and more. The installation of such a server is [[described here|serversetup]].
+
+When deploying an application in an existing network, there are several considerations to ensure the application remains secure. These aspects are [[described here|security]].
+
