@@ -32,7 +32,7 @@ Once you have completed the setup, you can proceed to the first example, which i
 ### [[03 Wifi|wifi]]
 ### [[04 Mqtt|mqtt]]
 ### [[05 REST|rest]]
-### [[06 Ntp|ntp]
+### [[06 Ntp|ntp]]
 ### [[07 Webupdate|webupdate]]
 ### [[08 MqttStatus|mqttstatus]]
 ### [[09 SysLogLogger|sysloglogger]]
