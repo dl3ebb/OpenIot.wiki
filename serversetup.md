@@ -49,5 +49,5 @@ The server installation is divided into multiple steps to ensure clarity and rep
 
 ### [[Ubuntu 24.04 LTS Desktop.|server_setup_os]]
 
-### [[Install Ubuntu 24.04 LTS Desktopn|server_setup_desktop]]
+### [[Install Ubuntu 24.04 LTS Desktop|server_setup_desktop]]
 
