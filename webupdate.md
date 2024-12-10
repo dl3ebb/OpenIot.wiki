@@ -131,4 +131,5 @@ to
 
 Before generating the image or you will create an update loop 
 
-[[Back to Ntp|ntp]] <p align="right">[[Forward to MqttStatus|mqttstatus]]</p>
+--- 
+| [[← Previous Page (NTP)|ntp]] | [[↑ Tutorial Main Page|tutorial]] | [[Next Page (MQTT Status) →|mqttstatus]] |
