@@ -8,7 +8,7 @@ Download the latest image for the desktop version of Ubuntu from the official we
 
 ## Upload the image to the Proxmox Cluster
 
-![image](https://github.com/user-attachments/assets/d5faa96d-d3fb-4480-95ae-7535f0199f26)
+<img src="https://github.com/user-attachments/assets/d5faa96d-d3fb-4480-95ae-7535f0199f26" width="600"/>
 
 ## Create a VM based on this image 
 
