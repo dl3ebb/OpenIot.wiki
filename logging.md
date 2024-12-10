@@ -60,5 +60,7 @@ The logger object internally uses the `vsnprintf` method. The string can include
 
 The syslog feature is explained in a separate example: [[09 SyslogLogger|sysloglogger]].
 
+--- 
+| [[← Previous Page (Hello OpenIot)|helloOpeniot]] | [[↑ Tutorial Main Page|tutorial]] | [[Next Page (Wi-Fi) →|wifi]] |
 
 
