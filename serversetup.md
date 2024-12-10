@@ -45,9 +45,10 @@ The SMB protocol is chosen to facilitate data exchange with Windows clients in t
 * Store the files locally on the cluster if the cluster's configuration supports it.
 
 ### Installation Plan
+
 The server installation is divided into multiple steps to ensure clarity and reproducibility. Here we go :
 
-#### [[Ubuntu 24.04 LTS Desktop.|server_setup_os]]
+#### [[Setup VM under Proxmox|server_setup_os]] (Optional)
 
 #### [[Install Ubuntu 24.04 LTS Desktop|server_setup_desktop]]
 
