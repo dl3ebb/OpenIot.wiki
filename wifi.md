@@ -86,7 +86,7 @@ Once the connection to the Wi-Fi is established, the console will display the fo
 
 The device has successfully connected to the Wi-Fi network and is accessible at the IP address `10.103.229.124`. (The network segment `10.103/16` is my iot VLAN.)
 
-[[back to logging|logging]] <p align="right">[[Forward to MQTT|mqtt]]
-
+--- 
+| [[← Previous Page (Logging)|logging]] | [[↑ Tutorial Main Page|tutorial]] | [[Next Page (MQTT) →|mqtt]] |
 
     
