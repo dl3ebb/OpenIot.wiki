@@ -51,3 +51,6 @@ The server installation is divided into multiple steps to ensure clarity and rep
 
 #### [[Install Ubuntu 24.04 LTS Desktop|server_setup_desktop]]
 
+#### [[Prepare Server|serversetup_prepare]]
+
+
