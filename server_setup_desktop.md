@@ -18,4 +18,4 @@ After the installation part ends, select restart and don't forget to remove the 
 
 ---
 
-| [[← Back to VM Setup|server_setup_os]] | [[← Back to Main Server Setup|serversetup]] | [[Next Page →|serversetup_prepare]] |
+| [[← Previous Page (VM Setup)|server_setup_os]] | [[↑ Server Setup|serversetup]] | [[Next Page →|serversetup_prepare]] |
