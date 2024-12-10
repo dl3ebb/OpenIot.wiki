@@ -54,4 +54,7 @@ The server installation is divided into multiple steps to ensure clarity and rep
 
 #### [[Prepare Server|serversetup_prepare]]
 
+#### [[Install Mosquitto|serversetup_mosquitto]]
+
+
 
