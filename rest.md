@@ -85,7 +85,7 @@ To turn the LED on, you can use:
 
 The device will respond with "OK" once the command is processed.
 
-
-[[Back to MQTT|mqtt]]  <p align="right">[[Forward to NTP|ntp]]</p>
+--- 
+| [[← Previous Page (MQTT)|mqtt]] | [[↑ Tutorial Main Page|tutorial]] | [[Next Page (NTP) →|ntp]] |
 
 
