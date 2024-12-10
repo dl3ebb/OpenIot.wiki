@@ -71,4 +71,4 @@ An important detail is the value `NewBoolValue` used during registration. This v
 When you upload this code to your device and press the button, the LED will toggle on or off.
 
 --- 
-[[↑ Tutorial Main Page|tutorial]] | [[Next Page (Logging) →|serversetup_prepare]] |
+[[↑ Tutorial Main Page|tutorial]] | [[Next Page (Logging) →|logging]] |
