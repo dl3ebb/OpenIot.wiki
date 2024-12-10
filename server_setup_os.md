@@ -60,6 +60,8 @@ Make sure the VM is started if the Cluster comes up
 
 <img src="https://github.com/user-attachments/assets/b48cba3b-ea40-4bfe-80a5-cc567c038078"/>
 
+--- 
+| [[↑ Server Setup Main Page|serversetup]] | [[Next Page (Install Ubuntu 24.04 LTS Desktop) →|server_setup_desktop]] |
 
 
 
