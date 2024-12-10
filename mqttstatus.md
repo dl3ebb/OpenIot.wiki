@@ -95,4 +95,6 @@ The strength of the Wi-Fi signal.
 
 This value should stabilize after a while. If it fluctuates, there might be a memory leak.
 
-[[Back To WebUpdate|webupdate]]  <p align="right">[[Forward to Sysloglogger|sysloglogger]]<p>
+
+--- 
+| [[← Previous Page (Web Update)|webupdate]] | [[↑ Tutorial Main Page|tutorial]] | [[Next Page (Syslog Logger) →|sysloglogger]] |
