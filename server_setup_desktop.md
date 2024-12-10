@@ -17,16 +17,5 @@ After the installation part ends, select restart and don't forget to remove the 
 <img src="https://github.com/user-attachments/assets/d8aee25b-7c86-48d0-8ea5-11f242548d24" width="600" />
 
 ---
-<table style="width: max-content;">
-    <tr>
-        <td style="text-align: left;">
-            [[← Back to VM Setup|server_setup_os]]
-        </td>
-        <td style="text-align: center;">
-            [[← Back to Main Server Setup|server_setup]]
-        </td>
-        <td style="text-align: right;">
-            [[Next Page →|server_setup_prepare]]
-        </td>
-    </tr>
-</table>
+
+| [[← Back to VM Setup|server_setup_os]] | [[← Back to Main Server Setup|serversetup]] | [[Next Page →|serversetup_prepare]] |
