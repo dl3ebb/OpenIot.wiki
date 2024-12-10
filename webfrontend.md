@@ -130,4 +130,4 @@ The LedButton serves multiple purposes:
 
 With these tools, OpenIot facilitates seamless integration between IoT devices and their web frontends, enabling efficient monitoring and control.
 
-[[Back to SyslogLogger|sysloglogger]]   
+| [[← Previous Page (Syslog Logger)|sysloglogger]] | [[↑ Tutorial Main Page|tutorial]] |
