@@ -84,5 +84,6 @@ Log messages from the program are initially stored in a queue.
 These messages are sent to the log server line by line every 30 ms in the background.
 This approach ensures that sending logs does not slow down the application's execution.
 
-[[Back to MqttStatus|mqttstatus]]  <p align="right">[[Forward to Web Frontend|webfrontend]]</p>
+--- 
+| [[← Previous Page (Back to MQTT Status)|mqttstatus]] | [[↑ Tutorial Main Page|tutorial]] | [[Next Page (Web Frontend) →|webfrontend]] |
 
