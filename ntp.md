@@ -68,11 +68,5 @@ After starting the device, the NTP status will be displayed, and after a few sec
     INFO  - Offset Dst (sec)      : 3600
     INFO  - NTP update : 08.12.2024 15:46:14
 
-[[Back to REST|rest]] <p align="right">[[Forward to Webupdate|webupdate]]
-
-
-
-
-
-
-
+--- 
+| [[← Previous Page (REST)|rest]] | [[↑ Tutorial Main Page|tutorial]] | [[Next Page (Web Update) →|webupdate]] |
