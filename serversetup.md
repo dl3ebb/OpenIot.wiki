@@ -47,7 +47,7 @@ The SMB protocol is chosen to facilitate data exchange with Windows clients in t
 ### Installation Plan
 The server installation is divided into multiple steps to ensure clarity and reproducibility. Here we go :
 
-### [[Ubuntu 24.04 LTS Desktop.|server_setup_os]]
+#### [[Ubuntu 24.04 LTS Desktop.|server_setup_os]]
 
-### [[Install Ubuntu 24.04 LTS Desktop|server_setup_desktop]]
+#### [[Install Ubuntu 24.04 LTS Desktop|server_setup_desktop]]
 
