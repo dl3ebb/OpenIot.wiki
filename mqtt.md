@@ -102,4 +102,5 @@ Additionally, the LED has a subscribe topic that binds it to the value of the to
 
 The MQTT connector accepts `true`, `on`, or `1` for logical `true`, and any other values will be evaluated as logical `false`.
 
-[[Back to wifi|wifi]] <p align="right">[[Forward to REST|rest]]</p>
+--- 
+| [[← Previous Page (Wi-Fi)|logging]] | [[↑ Tutorial Main Page|tutorial]] | [[Next Page (REST) →|rest]] |
