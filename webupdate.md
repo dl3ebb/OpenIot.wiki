@@ -79,7 +79,7 @@ passes the application name and version number to the OpenIot core. To upload a 
     
     APP="OpenIotWebUpdate"
     VERSION="2"
-    SERVER="root@your.update.server"
+    SERVER="user@your.update.server"
     REMOTE_PATH="/var/www/html/update/img"
     PROJECT_DIR="c:/Users/<user>/<project_dir>"
     PLATFORMIO_BIN="c:/Users/<user>/.platformio/penv/Scripts/platformio.exe"
