@@ -56,5 +56,8 @@ The server installation is divided into multiple steps to ensure clarity and rep
 
 #### [[Install Mosquitto|serversetup_mosquitto]]
 
+#### [[Install Syslog|serversetup_syslog]]
+
+#### [[Install Webupdate|serversetup_webupdate]]
 
 
