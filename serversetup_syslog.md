@@ -29,6 +29,7 @@ This creates a separate log file for each hostname. The filter on 127.0.0.1 ensu
 
 **4. Restart the rsyslog service to apply the changes:**
 
+    sudo systemctl daemon-reload
     sudo systemctl restart rsyslog
 
 ## Testing the Setup 
