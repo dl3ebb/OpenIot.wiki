@@ -102,6 +102,9 @@ If you have an application that uses MQTT and Web Frontend, you can simply enter
 
 You should then find the application's topics in the MQTT Broker. 
 
+<img src="https://github.com/user-attachments/assets/d461df80-a297-483a-b8df-a95af57ff179" width="600px" />
+
+
 ---
 
 | [[← Previous Page (Prepare Server)|server_setup_desktop]] | [[↑ Server Setup Main Page|serversetup]] | [[Next Page (Install Syslog) →|serversetup_syslog]] |
