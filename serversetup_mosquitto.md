@@ -96,6 +96,12 @@ Click on "Connect"
 
 <img src="https://github.com/user-attachments/assets/13cfed48-f2a7-409d-8d79-0357803cf765" width="600px" />
 
+If you have an application that uses MQTT and Web Frontend, you can simply enter your credentials into the MQTT page, press save and reboot the device. 
+
+<img src="https://github.com/user-attachments/assets/2d4a64c1-c2e6-4a94-9ac2-1e17d0000592" width="600px" />
+
+You should then find the application's topics in the MQTT Broker. 
+
 ---
 
 | [[← Previous Page (Prepare Server)|server_setup_desktop]] | [[↑ Server Setup Main Page|serversetup]] | [[Next Page (Install Syslog) →|serversetup_syslog]] |
